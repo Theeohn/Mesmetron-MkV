@@ -18,15 +18,16 @@ and add your own!
 
 ### Controls
 
-| Input                    | Action                                                       |
-| ------------------------ | ------------------------------------------------------------ |
-| Top-left knob (rotate)   | Menu: moves the selection. Screensaver: screen brightness.   |
-| Top-left knob (press)    | Menu: starts the selected screensaver.                       |
-| Top-left knob (hold)     | Screensaver: returns to the menu.                            |
-| Top-right knob (rotate)  | Menu: moves the selection. Screensaver: changes the variant. |
-| Top-right knob (press)   | Menu: starts the selected screensaver. Screensaver: clears.  |
-| Top-right torch button   | Cycles screen brightness.                                    |
-| Power button / mode dial | Leaves the app.                                              |
+| Input                   | Action                                                       |
+| ----------------------- | ------------------------------------------------------------ |
+| Top-left knob (rotate)  | Menu: moves the selection. Screensaver: screen brightness.   |
+| Top-left knob (press)   | Menu: starts the selected screensaver.                       |
+| Top-left knob (hold)    | Screensaver: returns to the menu.                            |
+| Top-right knob (rotate) | Menu: moves the selection. Screensaver: changes the variant. |
+| Top-right knob (press)  | Menu: starts the selected screensaver. Screensaver: clears.  |
+| Top-right torch button  | Cycles screen brightness.                                    |
+| Power button            | Restarts the Pip-Boy.                                        |
+| Mode dial               | Leaves the app.                                              |
 
 The Pip-Boy won't go to sleep on its own while the Mesmetron is running. Your
 brightness and sleep settings are put back when you leave.
@@ -38,7 +39,7 @@ screen, edge to edge.
 
 | Screensaver | Variants                                   |
 | ----------- | ------------------------------------------ |
-| BOMBS       | Light drop, steady drop, heavy barrage     |
+| BOMBS       | Heavy barrage, light drop, steady drop     |
 | BOUNCER     | Clock, RobCo logo, roach                   |
 | BURST       | Slow, medium, fast                         |
 | FIREWORKS   | 3, 4 or 5 shells in the air at once        |

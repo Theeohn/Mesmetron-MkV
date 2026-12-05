@@ -145,10 +145,15 @@
     Pip.updateBrightness();
   }
 
-  // Unhooks the app. Called by the OS when the mode dial is turned, and by the
-  // frame timer below when the power button is pressed or the Pip-Boy goes to
-  // sleep. Safe to run more than once.
+  // The power button watch (see onPower)
+  let powerWatch;
+
+  // Unhooks the app. Called by the OS when the mode dial is turned, by
+  // onPower() just before the power button restarts the Pip-Boy, and by the
+  // screen timer if the Pip-Boy goes to sleep. Safe to run more than once.
   function unhook() {
+    if (powerWatch) clearWatch(powerWatch);
+    powerWatch = undefined;
     if (frameInterval) clearInterval(frameInterval);
     frameInterval = undefined;
     Pip.removeListener('knob1', onKnob1);
@@ -167,12 +172,25 @@
   }
   Pip.remove = unhook;
 
-  // One frame, every 40ms. The Mk V OS doesn't unhook apps when the screen
-  // goes off, so a press of the power button (or the Pip-Boy going to sleep)
-  // unhooks the app here. It also times a held left-wheel press.
+  // One press of the power button restarts the Pip-Boy, the same as the
+  // official apps. The app is unhooked first so the settings it changed
+  // (sleep timeout, brightness) are put back before the restart.
+  function onPower() {
+    unhook();
+    E.reboot();
+  }
+  powerWatch = setWatch(onPower, BTN_POWER, {
+    debounce: 50,
+    edge: 'rising',
+    repeat: true,
+  });
+
+  // One frame, every 40ms. If the Pip-Boy goes to sleep, the app is unhooked
+  // here (the power button restarts the Pip-Boy instead: see onPower). It also
+  // times a held left-wheel press.
   function frame() {
     'ram';
-    if (Pip.sleeping || (global.BTN_POWER && BTN_POWER.read())) return unhook();
+    if (Pip.sleeping) return unhook();
     if (pressT) {
       if (!(global.KNOB1_BTN && KNOB1_BTN.read())) pressT = 0;
       else if (getTime() - pressT >= 0.5) {
