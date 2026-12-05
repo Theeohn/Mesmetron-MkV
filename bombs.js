@@ -13,26 +13,26 @@
 (function (M) {
   const G = M.G,
     R = M.rnd;
-  const MAX = 50;
-  const COUNT = new Uint8Array([25, 35, 50]),
+  const MAX = 25;
+  const COUNT = new Uint8Array([12, 18, 25]),
     SPEED = new Float32Array([0.8, 1, 1.3]);
   // Direction of fall: 50 degrees from straight down, toward the left
   const DX = -0.766,
     DY = 0.643;
   // The bomb is drawn once into a small SW x SH image at the fall angle, then
   // stamped for every bomb each frame. K sets its length (20 * K pixels).
-  const SW = 24,
-    SH = 22,
+  const SW = 48,
+    SH = 44,
     HX = SW / 2,
     HY = SH / 2,
-    K = 1.05;
+    K = 2.1;
   // Bombs come in along the top edge or down the right edge: a start x
   // across 0..SPAN (just above the top) covers both, as they drift left.
   const SPAN = 400 + Math.round(((320 + SH) * -DX) / DY);
   const bx = new Float32Array(MAX),
     by = new Float32Array(MAX),
     bv = new Float32Array(MAX);
-  let n = 25,
+  let n = 12,
     sp = 1,
     img;
 
@@ -49,11 +49,16 @@
       }
       return o;
     }
-    // oval body, rounded at both ends
+    // cylinder body: straight sides, a rounded nose and a slightly rounded back
     const body = [];
-    for (let k = 0; k < 20; k++) {
-      const t = (k * Math.PI) / 10;
-      body.push(3 + 7 * Math.cos(t), 3.4 * Math.sin(t));
+    let k, t;
+    for (k = 0; k <= 8; k++) {
+      t = (k * Math.PI) / 8 - Math.PI / 2;
+      body.push(6 + 4 * Math.cos(t), 3.1 * Math.sin(t));
+    }
+    for (k = 0; k <= 8; k++) {
+      t = (k * Math.PI) / 8 + Math.PI / 2;
+      body.push(-2.5 + 1.5 * Math.cos(t), 3.1 * Math.sin(t));
     }
     g.setColor(2)
       .fillPoly(pts(body))
