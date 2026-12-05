@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, "vortex" screensaver
 //  Author: @Theeohn
-//  License: MIT
+//  License: AGPL-3.0-or-later
 // =============================================================================
 
 // Rotating rings of polygons, like flying down a tunnel.

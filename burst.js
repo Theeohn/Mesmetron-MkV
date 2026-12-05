@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, "burst" screensaver
 //  Author: @Theeohn
-//  License: MIT
+//  License: AGPL-3.0-or-later
 // =============================================================================
 
 // Mirrored spokes from the centre, pulsing in and out.

@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, title screen
 //  Author: @Theeohn
-//  License: MIT
+//  License: AGPL-3.0-or-later
 // =============================================================================
 
 // This is the ONE list of screensavers. To add your own:
@@ -23,6 +23,7 @@
     { name: 'VORTEX', file: 'vortex.min.js' },
     { name: 'WARP', file: 'warp.min.js' },
     { name: 'WEB', file: 'web.min.js' },
+    { name: 'BOMBS', file: 'bombs.min.js' },
   ];
   // List box below the title lettering, 4 rows; hint box under it
   const BX1 = 60,

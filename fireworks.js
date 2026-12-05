@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, "fireworks" screensaver
 //  Author: @Theeohn
-//  License: MIT
+//  License: AGPL-3.0-or-later
 // =============================================================================
 
 // Mortar shells arc up from the bottom and burst into particles.

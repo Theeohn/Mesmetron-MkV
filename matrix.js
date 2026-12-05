@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, "matrix" screensaver
 //  Author: @Theeohn
-//  License: MIT
+//  License: AGPL-3.0-or-later
 // =============================================================================
 
 // Code rain. Each column starts on its own at random.
