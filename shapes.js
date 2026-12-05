@@ -9,7 +9,7 @@
 (function (M) {
   const G = M.G;
   const CX = 200,
-    CY = 150,
+    CY = 160,
     DIST = 3.5,
     SCALE = 180;
   // Vertices as x,y,z triples; edges as vertex index pairs

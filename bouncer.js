@@ -83,7 +83,7 @@
     const minX = Math.max(40, sw / 2) | 0,
       maxX = Math.min(360, 400 - sw / 2) | 0,
       minY = Math.max(40, sh / 2) | 0,
-      maxY = Math.min(260, 300 - sh / 2) | 0;
+      maxY = Math.min(280, 320 - sh / 2) | 0;
     cx = minX + R(maxX - minX + 1);
     cy = minY + R(maxY - minY + 1);
   }
@@ -101,7 +101,7 @@
         vx = -vx;
         b = 1;
       }
-      if (cy < sh / 2 || cy > 300 - sh / 2) {
+      if (cy < sh / 2 || cy > 320 - sh / 2) {
         vy = -vy;
         b = 1;
       }
@@ -115,7 +115,7 @@
         vy = ox * s + vy * c;
       }
       cx = E.clip(cx, sw / 2, 400 - sw / 2);
-      cy = E.clip(cy, sh / 2, 300 - sh / 2);
+      cy = E.clip(cy, sh / 2, 320 - sh / 2);
       G.setColor(3);
       if (!variant) {
         if (++clockTick >= 25) {

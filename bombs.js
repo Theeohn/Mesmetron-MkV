@@ -28,7 +28,7 @@
     K = 1.05;
   // Bombs come in along the top edge or down the right edge: a start x
   // across 0..SPAN (just above the top) covers both, as they drift left.
-  const SPAN = 400 + Math.round(((300 + SH) * -DX) / DY);
+  const SPAN = 400 + Math.round(((320 + SH) * -DX) / DY);
   const bx = new Float32Array(MAX),
     by = new Float32Array(MAX),
     bv = new Float32Array(MAX);
@@ -68,6 +68,10 @@
     g.setColor(1).setPixel(b[0], b[1]);
     img = g.asImage('object');
     img.transparent = 0;
+    // Draw the image's own colors 0-3 as they are. Without a palette a 2bpp
+    // image is shaded between the background and the current foreground
+    // color, which comes out black when the menu left the color at 0.
+    img.palette = new Uint16Array([0, 1, 2, 3]);
   }
 
   // Puts bomb i back in at the top or right edge with a new speed
@@ -85,7 +89,7 @@
       for (let i = 0; i < n; i++) {
         drop(i);
         // start part of the way through the fall, spread over the screen
-        const d = R(380);
+        const d = R(400);
         bx[i] += DX * d;
         by[i] += DY * d;
       }
@@ -97,7 +101,7 @@
         bx[i] += DX * bv[i];
         by[i] += DY * bv[i];
         // gone off the left or the bottom: drop it again
-        if (bx[i] < -HX || by[i] > 300 + HY) drop(i);
+        if (bx[i] < -HX || by[i] > 320 + HY) drop(i);
         G.drawImage(img, (bx[i] - HX) | 0, (by[i] - HY) | 0);
       }
     },

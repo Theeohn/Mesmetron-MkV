@@ -13,8 +13,8 @@
 (function (M) {
   const G = M.G;
   const CX = 200,
-    CY = 150,
-    MAXR = 250, // centre to corner
+    CY = 160,
+    MAXR = 257, // centre to corner
     REV = 5, // turns per wire
     B = MAXR / (REV * 6.283),
     RSTEP = 1.25, // radius grown per tick

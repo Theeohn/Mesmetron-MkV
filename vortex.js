@@ -13,8 +13,8 @@
 (function (M) {
   const G = M.G;
   const CX = 200,
-    CY = 150,
-    K = 0.85; // ring size for the 400x300 screen
+    CY = 160,
+    K = 0.85; // ring size for the 400x320 screen
   let sides = 3,
     tick = 0;
 

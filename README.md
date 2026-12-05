@@ -33,21 +33,22 @@ brightness and sleep settings are put back when you leave.
 
 ### Screensavers
 
-Each one has three variants on the right wheel.
+Each one has three variants on the right wheel, and all of them fill the whole
+screen, edge to edge.
 
 | Screensaver | Variants                                   |
 | ----------- | ------------------------------------------ |
+| BOMBS       | Light drop, steady drop, heavy barrage     |
 | BOUNCER     | Clock, RobCo logo, roach                   |
-| FIREWORKS   | 3, 4 or 5 shells in the air at once        |
 | BURST       | Slow, medium, fast                         |
+| FIREWORKS   | 3, 4 or 5 shells in the air at once        |
 | MATRIX      | Fast, medium, slow                         |
 | RIBBON      | Three speeds and paths                     |
-| SPIRAL      | Two wires, three wires, two out and two in |
 | SHAPES      | Tetrahedron, cube, octahedron              |
+| SPIRAL      | Two wires, three wires, two out and two in |
 | VORTEX      | Triangles, squares, pentagons              |
 | WARP        | Slow, medium, fast                         |
 | WEB         | Atomic orbits, twisting helix, starburst   |
-| BOMBS       | Light drop, steady drop, heavy barrage     |
 
 ### Make Your Own
 
@@ -55,8 +56,8 @@ Each one has three variants on the right wheel.
    screensaver follows.
 2. Minify it and copy it to `USER/MESMETRON/` on the SD card, e.g.
    `mine.min.js`.
-3. Add a line for it to the `ITEMS` list at the top of `title.js`, e.g.
-   `{ name: 'MINE', file: 'mine.min.js' }`, then minify that to
+3. Add a line for it, in alphabetical order, to the `ITEMS` list at the top of
+   `title.js`, e.g. `{ name: 'MINE', file: 'mine.min.js' }`, then minify that to
    `USER/MESMETRON/title.min.js`.
 
 If a screensaver file can't be loaded, you're sent back to the menu with a

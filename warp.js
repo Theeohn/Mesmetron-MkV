@@ -11,8 +11,8 @@
     R = M.rnd;
   const MAX_N = 26,
     CX = 200,
-    CY = 150,
-    OFF = 250; // distance at which a star has left the screen
+    CY = 160,
+    OFF = 257; // distance at which a star has left the screen
   const COUNT = [17, 23, 26],
     MIN = [11, 17, 20]; // never fewer stars than this
   const ang = new Float32Array(MAX_N),

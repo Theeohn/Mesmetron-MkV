@@ -49,7 +49,7 @@
     cols = Math.min(base * 2, MCOLS);
     cellW = 400 / base;
     stepW = cellW / 2;
-    rows = Math.ceil(300 / cellH);
+    rows = Math.ceil(320 / cellH);
     const s = baseSpd();
     for (let c = 0; c < cols; c++) {
       if (!R(4)) {

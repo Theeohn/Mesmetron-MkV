@@ -10,7 +10,7 @@
   const G = M.G,
     R = M.rnd;
   const W = 400,
-    H = 300,
+    H = 320,
     SHELLS = 5,
     PARTS = 50,
     GRAV = 0.3;
@@ -39,7 +39,7 @@
       sx[i] = 117 + R(167);
       sy[i] = H;
       // Peaks between 38px from the top and halfway down
-      const ty = 38 + R(108),
+      const ty = 38 + R(122),
         dy = H - ty;
       svy[i] = -Math.sqrt(2 * GRAV * dy);
       // Lean no more than 25 degrees either way

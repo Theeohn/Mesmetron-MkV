@@ -18,17 +18,20 @@
   if (Pip.remove) Pip.remove();
   delete Pip.remove;
 
-  // 400x300 2bpp off-screen buffer covering the visible part of the display.
-  // It lives in CCM RAM above the 32KB audio ring buffer (same technique as
-  // the official Custom Image app), so it costs no JS heap. Colors 0-3 map to
-  // the current Pip-Boy theme palette (0 = black, 3 = brightest).
-  // Screensavers are drawn without the scanline effect.
-  let G = Graphics.createArrayBuffer(400, 300, 2, {
+  // 400x320 2bpp off-screen buffer, the full height of the display: the
+  // Mesmetron ignores the bezel, so the title image and the screensavers run
+  // from the very top of the screen to the very bottom. It lives in CCM RAM
+  // above the 32KB audio ring buffer (same technique as the official Custom
+  // Image app, which uses 400x300), so it costs no JS heap. 400x320 at 2bpp
+  // is 32,000 bytes, which still fits in the 32KB left above the ring buffer.
+  // Colors 0-3 map to the current Pip-Boy theme palette (0 = black,
+  // 3 = brightest). Screensavers are drawn without the scanline effect.
+  let G = Graphics.createArrayBuffer(400, 320, 2, {
     msb: true,
-    buffer: E.toArrayBuffer(E.memoryArea(0x10000000 + 32768, 30000)),
+    buffer: E.toArrayBuffer(E.memoryArea(0x10000000 + 32768, 32000)),
   });
   const BLIT = { noScanEffect: true };
-  G.flip = () => Pip.blitImage(G, 40, 11, BLIT);
+  G.flip = () => Pip.blitImage(G, 40, 0, BLIT);
 
   // A screensaver app has to stay awake; the idle timeout is restored on exit.
   const idle = settings.idleTimeout;

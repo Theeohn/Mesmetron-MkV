@@ -8,8 +8,10 @@
 // Variants: atomic orbits, twisting helix, starburst.
 //
 // How a screensaver file works (copy this one to make your own):
-//   - The file calls itself with Pip.MSM (named M here). M.G is the 400x300
-//     2bpp screen buffer, M.rnd(n) gives a whole number from 0 to n - 1.
+//   - The file calls itself with Pip.MSM (named M here). M.G is the 400x320
+//     2bpp screen buffer, the whole height of the display (the bezel is
+//     ignored, so draw right to the edges). M.rnd(n) gives a whole number
+//     from 0 to n - 1.
 //   - It sets M.mod = { init(variant), draw() }.
 //   - init(v) is called when it starts and whenever the right wheel picks
 //     another variant (0, 1 or 2), right after the screen is cleared.
@@ -21,7 +23,7 @@
     R = M.rnd;
   const N = 14,
     CX = 200,
-    CY = 150;
+    CY = 160;
   const LINKS = new Int8Array([3, 7, 5]); // which node each node links to
   const ang = new Float32Array(N),
     spd = new Float32Array(N),
@@ -58,7 +60,7 @@
         links();
       }
       const rx = 83 + 108 * Math.abs(Math.sin(tick / 41)),
-        ry = 66 + 84 * Math.abs(Math.sin(tick / 53 + 1));
+        ry = 70 + 90 * Math.abs(Math.sin(tick / 53 + 1));
       for (let i = 0; i < N; i++) {
         const a = (ang[i] += spd[i]);
         if (variant === 0) {

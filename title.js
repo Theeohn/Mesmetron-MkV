@@ -8,39 +8,42 @@
 //   1. Copy a screensaver file (web.js is the simplest) and keep its shape:
 //      it calls itself with Pip.MSM and sets M.mod = { init(v), draw() }.
 //   2. Minify it and put it in USER/MESMETRON/ (e.g. mine.min.js).
-//   3. Add a line to ITEMS below: { name: 'MINE', file: 'mine.min.js' }.
+//   3. Add a line to ITEMS below, in alphabetical order:
+//      { name: 'MINE', file: 'mine.min.js' }.
 // If a file can't be loaded you're sent back here with a message instead.
 (function (M) {
   const G = M.G;
+  // Kept in alphabetical order
   const ITEMS = [
+    { name: 'BOMBS', file: 'bombs.min.js' },
     { name: 'BOUNCER', file: 'bouncer.min.js' },
-    { name: 'FIREWORKS', file: 'fireworks.min.js' },
     { name: 'BURST', file: 'burst.min.js' },
+    { name: 'FIREWORKS', file: 'fireworks.min.js' },
     { name: 'MATRIX', file: 'matrix.min.js' },
     { name: 'RIBBON', file: 'ribbon.min.js' },
-    { name: 'SPIRAL', file: 'spiral.min.js' },
     { name: 'SHAPES', file: 'shapes.min.js' },
+    { name: 'SPIRAL', file: 'spiral.min.js' },
     { name: 'VORTEX', file: 'vortex.min.js' },
     { name: 'WARP', file: 'warp.min.js' },
     { name: 'WEB', file: 'web.min.js' },
-    { name: 'BOMBS', file: 'bombs.min.js' },
   ];
   // List box below the title lettering, 4 rows; hint box under it
   const BX1 = 60,
     BX2 = 340,
-    BY1 = 126,
-    BY2 = 246,
-    ROWY0 = 142,
+    BY1 = 137,
+    BY2 = 257,
+    ROWY0 = 153,
     ROWH = 29,
     HX1 = 36,
     HX2 = 364,
-    HY1 = 248,
-    HY2 = 291;
+    HY1 = 259,
+    HY2 = 302;
   const CX = 200;
   let scroll = 0,
     dirty = 1;
 
-  // 400x300 2bpp image streamed straight into the screen buffer
+  // 400x320 2bpp image, top to bottom of the display, streamed straight
+  // into the screen buffer
   function drawBackground() {
     const f = E.openFile(M.path + 'title.bin', 'r');
     const a = new Uint8Array(G.buffer);

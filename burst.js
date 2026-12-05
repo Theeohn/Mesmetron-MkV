@@ -11,7 +11,7 @@
     R = M.rnd;
   const N = 12,
     CX = 200,
-    CY = 150;
+    CY = 160;
   const ang = new Float32Array(N),
     spd = new Float32Array(N),
     px = new Float32Array(N),

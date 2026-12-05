@@ -123,10 +123,33 @@
     "storageOptional": []
   },
   {
-    "id": "mesmetron",
-    "name": "Mesmetron",
+    "id": "magic8ball",
+    "name": "Magic 8 Ball+",
     "author": "@Theeohn",
-    "version": "1.1.0",
+    "version": "1.0.1",
+    "description": "A classic and an updated Magic 8 Ball, all 20 original and plenty of new responses. Plus a few rare responses if you keep asking! Spin or press a wheel to get a new answer!",
+    "icon": "magic8ball/assets/magic8ball.png",
+    "previews": [],
+    "tags": "game,fun",
+    "type": "app",
+    "readme": "magic8ball/README.md",
+    "storage": [
+      {
+        "name": "USER/magic8ball.js",
+        "url": "magic8ball/app.min.js"
+      },
+      {
+        "name": "USER/MAGIC_8_BALL/title.bin",
+        "url": "magic8ball/assets/title.bin"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "mesmetron",
+    "name": "MESMETRON",
+    "author": "@Theeohn",
+    "version": "1.1.1",
     "description": "Screensavers of all kinds rendered locally, no videos. Modular so you can make and add your own!",
     "icon": "mesmetron/assets/mesmetron.png",
     "previews": [],

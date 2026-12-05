@@ -9,7 +9,7 @@
 (function (M) {
   const G = M.G;
   const CX = 200,
-    CY = 150;
+    CY = 160;
   const px = new Float32Array(4),
     py = new Float32Array(4);
   let variant = 0,
@@ -24,7 +24,7 @@
       'ram';
       const t = (tick / 26) * (1 + variant * 0.6),
         nx = CX + 192 * Math.sin((3.1 + variant * 0.4) * t + Math.sin(t / 4.7)),
-        ny = CY + 141 * Math.sin((2.3 + variant * 0.3) * t);
+        ny = CY + 151 * Math.sin((2.3 + variant * 0.3) * t);
       if (tick > 10)
         G.setColor(0).drawLineAA(px[3] | 0, py[3] | 0, px[2] | 0, py[2] | 0);
       px[3] = px[2];
