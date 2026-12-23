@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, "web" screensaver
 //  Author: @Theeohn
-//  License: AGPL-3.0-or-later
+//  License: MIT
 // =============================================================================
 
 // A turning lattice of nodes on pulsing orbits, each linked to another.

@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron
 //  Author: Theeohn Megistus
-//  License: AGPL-3.0-or-later
+//  License: MIT
 //  Pip-Boy 3000 Mk V port of the Mesmetron 3000a holotape.
 // =============================================================================
 

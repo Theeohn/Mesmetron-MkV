@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, title screen
 //  Author: @Theeohn
-//  License: AGPL-3.0-or-later
+//  License: MIT
 // =============================================================================
 
 // This is the ONE list of screensavers. To add your own:

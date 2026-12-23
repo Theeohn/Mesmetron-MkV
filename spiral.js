@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, "spiral" screensaver
 //  Author: @Theeohn
-//  License: AGPL-3.0-or-later
+//  License: MIT
 // =============================================================================
 
 // Thick wires spiraling out from the centre, one wave after another.

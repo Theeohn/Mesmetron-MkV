@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, "bouncer" screensaver
 //  Author: @Theeohn
-//  License: AGPL-3.0-or-later
+//  License: MIT
 // =============================================================================
 
 // One thing bouncing off all four screen edges.

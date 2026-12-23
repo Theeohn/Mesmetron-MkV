@@ -66,11 +66,9 @@ message instead.
 
 ### License
 
-Copyright (C) 2026 Theeohn Megistus
+Copyright (c) 2026 Theeohn Megistus
 
-This app is free software, licensed under the GNU Affero General Public License,
-version 3 or (at your option) any later version. It comes with no warranty. See
-the [LICENSE](LICENSE) file or
-[GNU AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html) for the full terms.
+This app is released under the MIT License. See the [LICENSE](LICENSE) file for
+the full terms.
 
-`SPDX-License-Identifier: AGPL-3.0-or-later`
+`SPDX-License-Identifier: MIT`

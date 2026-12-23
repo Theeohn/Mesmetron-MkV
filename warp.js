@@ -1,7 +1,7 @@
 // =============================================================================
 //  Name: Mesmetron, "warp" screensaver
 //  Author: @Theeohn
-//  License: AGPL-3.0-or-later
+//  License: MIT
 // =============================================================================
 
 // A starfield rushing past, stars growing as they get closer.
